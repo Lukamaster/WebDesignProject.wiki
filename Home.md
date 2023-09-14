@@ -3,9 +3,11 @@ Welcome to the WebDesignProject wiki!
 Below is the full report/documentation about this project
 
 Introduction
+
 This project is a comprehensive e-commerce web application that demonstrates the basic requirements of e-commerce sites and the components that need to be implemented to make a successful and functional website that consumers can use to purchase products online. The application was constructed using React and Spring boot technologies for the frontend and backend respectively. The goals of the project were to demonstrate the functionality of a backend API being used to provide data about all the products the store offers as well as user and administrator accounts that are all stored within a SQL database that the backend API is connected to. This includes user functionality such as logging in and out and being able to make API calls to send only products of certain types.
 
 Project Structure
+
 To go into more detail about the structure of the project, the model used was a simple frontend/backend infrastructure that contained the entire UI and visuals within the frontend and the business logic and most logical processes within the backend. The frontend provided dynamic webpages and components that render on demand, while making API calls to the backend to provide product/user information and do CRUD operations, if necessary, per the user request. The project contains a main directory with two sub directories titled NvD Frontend and NvD Backend.
 
 Technologies Used
